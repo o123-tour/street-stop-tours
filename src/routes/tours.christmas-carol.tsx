@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHero } from "@/components/SiteHeader";
 import { Reviews } from "@/components/Reviews";
 import { faqs, images, tours } from "@/lib/content";
-import { PRICE_PER_PERSON_GBP } from "@/lib/schedule";
 
 const tour = tours[0]!;
 // Paternoster Square Column
@@ -92,9 +91,7 @@ function TourPage() {
             <div><dt className="eyebrow">Starts</dt><dd className="mt-1 text-base">{tour.start}</dd></div>
             <div><dt className="eyebrow">Ends</dt><dd className="mt-1 text-base">{tour.end}</dd></div>
             <div><dt className="eyebrow">Duration</dt><dd className="mt-1 text-base">{tour.duration}</dd></div>
-            <div><dt className="eyebrow">Times</dt><dd className="mt-1 text-base">7pm &amp; 9pm nightly, 7 November – 31 December 2026</dd></div>
-            <div><dt className="eyebrow">No tours</dt><dd className="mt-1 text-base">28 November · 24, 25 &amp; 26 December</dd></div>
-            <div><dt className="eyebrow">Price</dt><dd className="mt-1 text-base">£{PRICE_PER_PERSON_GBP} per person</dd></div>
+            <div><dt className="eyebrow">Availability</dt><dd className="mt-1 text-base">View live dates &amp; times when booking</dd></div>
           </dl>
           <Link to="/book" className="mt-6 block rounded bg-primary px-6 py-3 text-center font-sign text-sm font-semibold uppercase tracking-widest text-primary-foreground hover:bg-primary/90">Book this tour</Link>
         </aside>

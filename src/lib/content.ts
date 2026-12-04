@@ -5,6 +5,12 @@ import stephen from "@/assets/Guide_Stephen_Row.jpg";
 import carolGuide from "@/assets/carol_tour_guide.jpg";
 import steps from "@/assets/st_pauls_steps.jpg";
 
+export const GETYOURGUIDE_BOOKING_URL =
+  "https://www.getyourguide.com/london-l57/a-christmas-carol-dickens-london-walking-tour-t1553750/?ranking_uuid=4ec3ee9a-1471-4819-a9ea-51ca0b4d2049&q=dickens+tour+london";
+
+export const GETYOURGUIDE_REVIEW_URL =
+  "https://www.getyourguide.com/london-l57/a-christmas-carol-dickens-london-walking-tour-t1553750/#customer-reviews";
+
 export const images = {
   dome,
   ghost,
